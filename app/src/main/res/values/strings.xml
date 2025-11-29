@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Doma</string>
+    <string name="speaker_status">Alto-falante: %1$s</string>
+    <string name="bluetooth_status">Bluetooth: %1$s</string>
+    <string name="available">Disponível</string>
+    <string name="unavailable">Indisponível</string>
+    <string name="open_bluetooth">Abrir Bluetooth</string>
+    <string name="play_audio">Reproduzir Áudio</string>
+    <string name="stop_audio">Parar Áudio</string>
+    <string name="test_alarm">Testar Alarme</string>
+    <string name="read_message">Ler Mensagem</string>
+    <string name="security_alert">Alerta de Segurança</string>
+    <string name="voice_feedback">Feedback por Voz</string>
+    <string name="sample_message">Esta é uma mensagem de exemplo para leitura em voz alta.</string>
+    <string name="security_message">Alerta de segurança: Verifique o ambiente imediatamente.</string>
+    <string name="instruction_message">Instrução: Siga os procedimentos de segurança padrão.</string>
+</resources>
